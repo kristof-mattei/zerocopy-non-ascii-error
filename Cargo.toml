@@ -1,0 +1,9 @@
+[package]
+name = "zerocopy-non-ascii-error"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+zerocopy = { git = "https://github.com/google/zerocopy", branch = "G51354cfb7f9717a2e63a11c83c74dacce29366f2", features = [
+    "derive",
+] }
